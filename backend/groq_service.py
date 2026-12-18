@@ -5,7 +5,7 @@ from groq import Groq
 load_dotenv()
 
 API_KEY = os.getenv("GROQ_API_KEY")
-MODEL = "llama-3.3-70b-versatile"
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 client = Groq(api_key=API_KEY) if API_KEY else None
 
